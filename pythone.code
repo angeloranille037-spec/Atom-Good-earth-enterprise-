@@ -1,0 +1,24 @@
+# Good Earth Enterprise - Official Identity
+# If it's not yours, it's not yours.
+
+class Atom:
+    def __init__(self):
+        self.real_name = "Angelo Llanera Ranille"
+        self.reverse_name = "Ellinar Olegna"
+        self.short_name = "ALR"
+        self.nickname = "Atom"
+        self.org = "Good Earth Enterprise"
+        self.motto = "If it's not yours, it's not yours."
+
+    def who_am_i(self):
+        return f"{self.nickname} = {self.real_name} reversed = {self.reverse_name} | {self.org}"
+
+    def check_ownership(self, thing, owner):
+        if owner != self.real_name and owner != self.reverse_name:
+            return "Not mine. I won't take it."
+        return "Mine. I will protect it."
+
+# Run it
+atom = Atom()
+print(atom.who_am_i())
+print(atom.check_ownership("Good Earth Enterprise", "Angelo Llanera Ranille"))
